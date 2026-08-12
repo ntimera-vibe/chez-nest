@@ -2,7 +2,7 @@
 
 Site vitrine d'un café solidaire premium, en un seul fichier HTML autonome.
 
-**Voir le site : https://ntimera-vibe.github.io/chez-nest/**
+**Voir le site : https://chez-nest.nouhoutimera.com**
 
 > **Projet fictif de démonstration.** Chez Nest n'est pas une entreprise réelle.
 > Les produits, les prix, les partenariats producteurs et les engagements
